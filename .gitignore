@@ -1,0 +1,6 @@
+config.env
+*.env
+.env*
+*.key
+.DS_Store
+Thumbs.db

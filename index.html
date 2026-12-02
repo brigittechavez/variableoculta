@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variable Oculta · Ciencia animada</title>
+<meta name="description" content="Ciencia animada: la variable oculta detrás de cada gran idea. Videos y laboratorios interactivos de física, matemáticas, ingeniería e IA.">
+<meta property="og:title" content="Variable Oculta · Ciencia animada">
+<meta property="og:description" content="La variable oculta detrás de cada gran idea. Videos y laboratorios interactivos.">
+<link rel="icon" href="marca/VO_logo.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Space Grotesk"; src: url(fuentes/SpaceGrotesk.ttf) format("truetype"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Inter"; src: url(fuentes/Inter.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url(fuentes/JetBrainsMono.ttf) format("truetype"); font-weight: 100 800; font-display: swap; }
+:root { --grafito: #14181D; --pizarra: #172833; --tinta: #ECEAE4; --cian: #39C6E6; --violeta: #8E7CFF; --naranja: #FF8A5B; --ambar: #FFC44D; --verde: #8BDB5A; --rosa: #F06FB5; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--grafito); color: var(--tinta); font: 400 17px/1.55 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; display: flex; flex-direction: column; }
+.campo { position: fixed; inset: 0; z-index: 0; opacity: .5; pointer-events: none; }
+main { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 960px; margin: 0 auto; padding: 56px 22px 40px; }
+.marca { display: flex; align-items: center; gap: 14px; }
+.marca .x { width: 52px; height: 52px; }
+.marca .nombre { height: 46px; width: auto; }
+h1 { font: 600 clamp(34px, 6vw, 60px)/1.1 "Space Grotesk", system-ui, sans-serif; letter-spacing: -0.01em; margin: 56px 0 14px; max-width: 760px; }
+h1 em { font-style: normal; color: var(--cian); }
+.bajada { font-size: clamp(17px, 2vw, 20px); color: #C9D2D7; max-width: 620px; margin: 0 0 44px; }
+.rotulo { font: 600 12px "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase; color: #9FB0BA; margin: 0 0 14px; }
+.tarjeta { display: grid; grid-template-columns: 1fr auto; gap: 18px 28px; align-items: center; padding: 26px 28px; border-radius: 16px; background: rgba(23,40,51,.85); border: 1px solid rgba(236,234,228,.1); text-decoration: none; color: inherit; transition: transform .2s, border-color .2s; }
+.tarjeta:hover { transform: translateY(-3px); border-color: rgba(57,198,230,.5); }
+.tarjeta .fecha { font: 500 13px "JetBrains Mono", monospace; color: var(--cian); }
+.tarjeta h2 { font: 600 clamp(22px, 3vw, 28px)/1.2 "Space Grotesk", sans-serif; margin: 6px 0 8px; }
+.tarjeta p { margin: 0; opacity: .8; font-size: 15.5px; }
+.ideas { display: flex; gap: 6px; margin-top: 14px; }
+.ideas i { width: 10px; height: 10px; border-radius: 50%; }
+.ir { font: 600 15px "Inter", sans-serif; background: var(--cian); color: #10161B; padding: 12px 18px; border-radius: 10px; white-space: nowrap; }
+@media (max-width: 640px) { .tarjeta { grid-template-columns: 1fr; } .ir { justify-self: start; } }
+.proximo { margin-top: 14px; padding: 18px 28px; border-radius: 16px; border: 1px dashed rgba(236,234,228,.18); color: #9FB0BA; font-size: 15px; }
+footer { position: relative; z-index: 1; text-align: center; padding: 36px 22px 48px; color: #9FB0BA; font-size: 14px; }
+footer a { color: var(--tinta); }
+footer .frase { font: 600 18px "Space Grotesk", sans-serif; color: var(--tinta); margin-bottom: 6px; }
+@media (prefers-reduced-motion: reduce) { .tarjeta { transition: none; } }
+</style>
+</head>
+<body>
+<svg class="campo" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g fill="none" stroke="#3D4B54" stroke-width="1.2">
+    <path d="M-40 640 C 220 560 380 700 620 620 S 1040 470 1480 560"/>
+    <path d="M-40 700 C 240 620 400 760 640 680 S 1060 530 1480 620"/>
+    <path d="M-40 760 C 260 690 420 820 660 740 S 1080 600 1480 690"/>
+    <path d="M-40 820 C 280 760 440 880 680 800 S 1100 670 1480 760"/>
+    <path d="M900 120 C 1020 60 1220 90 1300 180 S 1240 380 1080 360 S 860 220 900 120 Z"/>
+    <path d="M950 150 C 1040 110 1190 130 1250 195 S 1200 330 1080 315 S 920 220 950 150 Z"/>
+    <path d="M1000 180 C 1060 155 1160 170 1200 210 S 1160 285 1085 275 S 985 230 1000 180 Z"/>
+  </g>
+  <g fill="none" stroke="#39C6E6" stroke-width="2" stroke-linecap="round">
+    <path d="M620 620 C 760 590 860 540 960 520"/>
+    <path d="M1060 172 C 1120 168 1170 180 1196 205"/>
+  </g>
+</svg>
+<main>
+  <div class="marca"><img class="x" src="marca/VO_logo.svg" alt=""><img class="nombre" src="marca/VO_logotipo.svg" alt="Variable Oculta"></div>
+  <h1>La variable oculta detrás de <em>cada gran idea</em>.</h1>
+  <p class="bajada">Ciencia animada sobre física, matemáticas, ingeniería e inteligencia artificial. Cada video tiene un laboratorio para que muevas, rompas y entiendas la idea con tus propias manos.</p>
+
+  <p class="rotulo">Laboratorios</p>
+  <a class="tarjeta" href="v/01-como-aprende-ia/index.html">
+    <div>
+      <div class="fecha">Video 01 · Inteligencia artificial</div>
+      <h2>Cómo aprende de verdad una inteligencia artificial</h2>
+      <p>Una neurona que se enciende, una montaña que se baja a ciegas, una bola con inercia y la culpa que viaja hacia atrás. Seis estaciones para tocar.</p>
+      <div class="ideas" aria-hidden="true"><i style="background:var(--violeta)"></i><i style="background:var(--naranja)"></i><i style="background:var(--cian)"></i><i style="background:var(--ambar)"></i><i style="background:var(--verde)"></i><i style="background:var(--rosa)"></i></div>
+    </div>
+    <span class="ir">Abrir el laboratorio →</span>
+  </a>
+  <div class="proximo">Próximo laboratorio: el error de unidades que destruyó una nave de la NASA.</div>
+</main>
+<footer>
+  <div class="frase">Despejando lo que no se ve.</div>
+  <div>Videos nuevos los martes, jueves y sábados en <a href="https://www.youtube.com/@variableocultaES" target="_blank" rel="noopener">YouTube</a>.</div>
+</footer>
+</body>
+</html>
