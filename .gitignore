@@ -4,3 +4,7 @@ config.env
 *.key
 .DS_Store
 Thumbs.db
+
+# Documentación interna (AI Creative System): nunca a GitHub ni a Netlify
+Landing_process/
+_borradores/
