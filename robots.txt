@@ -1,0 +1,5 @@
+# Variable Oculta: todo abierto a buscadores y a IAs (SEO, AEO y GEO).
+User-agent: *
+Allow: /
+
+Sitemap: https://variable-oculta.netlify.app/sitemap-index.xml

@@ -1,11 +1,12 @@
 # web/ · El sitio publicado de Variable Oculta
 
-Esta carpeta es **lo que se sube a Netlify**, tal cual. **No se edita a mano**: recibe la versión compilada de `sitio/`, que es donde vive el código (React + Vite). Ver `sitio/LEEME.md`.
+Esta carpeta es **lo que se sube a Netlify**, tal cual. **No se edita a mano**: recibe la versión compilada de `sitio/`, que es donde vive el código (Astro + React). Ver `sitio/LEEME.md`.
 
 ## Qué hay
 ```
 index.html                 ← la portada
-assets/                    ← el código compilado (nombres con huella: cambian en cada versión)
+_astro/                    ← el código compilado (nombres con huella: cambian en cada versión). Hasta la versión Vite se llamaba assets/
+sitemap-index.xml  robots.txt  llms.txt  ← para buscadores e IAs (se arman al compilar)
 v/01-como-aprende-ia/      ← laboratorio del V01: index.html, og.png (imagen para compartir) y V01.jpg
 marca/  fuentes/           ← logo, favicon, imagen para compartir del inicio y letras (con su licencia OFL)
 conteo/count.js            ← medición de visitas (GoatCounter, sin cookies)

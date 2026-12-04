@@ -1,0 +1,1 @@
+import{s as e}from"./ganchos.DXZfdiMG.js";import{t}from"./jsx-runtime.CVFlYIZn.js";var n=t();function r({as:t=`div`,className:r=``,children:i,...a}){let[o,s]=e(.12,!0);return(0,n.jsx)(t,{ref:o,className:`sube ${s?`visto`:``} ${r}`.trim(),...a,children:i})}export{r as t};

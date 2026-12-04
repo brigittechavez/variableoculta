@@ -1,0 +1,16 @@
+# Variable Oculta
+
+> Ciencia animada en español: videos de física, matemáticas, ingeniería e inteligencia artificial, cada uno con un laboratorio interactivo y gratis para mover, romper y comprobar la idea.
+
+Cada video trae una página con simulaciones que se mueven, preguntas que guían y corrigen, dudas frecuentes respondidas y la lista de fuentes. Cada dato lleva un sello de evidencia: medido, probable, especulación o calculado.
+
+## Laboratorios
+- [Cómo aprende de verdad una inteligencia artificial](https://variable-oculta.netlify.app/v/01-como-aprende-ia/): Una neurona que se enciende, una montaña que se baja a ciegas, una bola con inercia y la culpa que viaja hacia atrás.
+  Temas: inteligencia artificial, redes neuronales, neurona artificial, perceptrón, problema XOR, descenso del gradiente, retropropagación (backpropagation), momentum, gradiente que se desvanece, ReLU.
+  Video (22 min): https://www.youtube.com/watch?v=HGKGbF-Bpgo
+
+## Canal
+- [Variable Oculta en YouTube](https://www.youtube.com/@variableocultaES): los videos completos, de 12 a 32 minutos.
+
+## Optional
+- [Sitemap](https://variable-oculta.netlify.app/sitemap-index.xml)
