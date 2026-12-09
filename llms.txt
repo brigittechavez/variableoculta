@@ -5,6 +5,9 @@
 Cada video trae una página con simulaciones que se mueven, preguntas que guían y corrigen, dudas frecuentes respondidas y la lista de fuentes. Cada dato lleva un sello de evidencia: medido, probable, especulación o calculado.
 
 ## Laboratorios
+- [¿Cómo un error de unidades DESTRUYÓ una nave de la NASA?](https://variable-oculta.netlify.app/v/02-error-unidades-nasa/): Una balanza con newtons y libras, un cajero tramposo frente a uno justo, el reloj del Patriot que se atrasa y dos balanzas que mienten distinto.
+  Temas: error de unidades, Mars Climate Orbiter, newton y libra-fuerza, análisis dimensional, error sistemático y error aleatorio, misil Patriot, error de redondeo, Bolsa de Vancouver, telescopio Hubble, exactitud y precisión, neutrinos de OPERA.
+  Video (11 min): https://www.youtube.com/watch?v=C7Cr0OsPo-E
 - [Cómo aprende de verdad una inteligencia artificial](https://variable-oculta.netlify.app/v/01-como-aprende-ia/): Una neurona que se enciende, una montaña que se baja a ciegas, una bola con inercia y la culpa que viaja hacia atrás.
   Temas: inteligencia artificial, redes neuronales, neurona artificial, perceptrón, problema XOR, descenso del gradiente, retropropagación (backpropagation), momentum, gradiente que se desvanece, ReLU.
   Video (22 min): https://www.youtube.com/watch?v=HGKGbF-Bpgo

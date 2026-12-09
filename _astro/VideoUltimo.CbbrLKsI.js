@@ -1,0 +1,1 @@
+import{t as e}from"./react.Cg_pLmHK.js";import{t}from"./FachadaVideo.BApd1Rw-.js";import{t as n}from"./jsx-runtime.CVFlYIZn.js";var r=e(),i=n();function a({video:e}){let[n,a]=(0,r.useState)(null);return(0,i.jsx)(t,{video:e,className:`m-video`,inicio:n,onPlay:a,tamanos:`(max-width: 860px) 100vw, 56vw`})}export{a as default};
