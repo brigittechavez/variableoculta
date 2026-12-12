@@ -1,0 +1,1 @@
+export{t as TarjetaLab,n as TarjetaProximo,a as abierto,r as default}from"./Tarjetas.WfdSprMe.js";
