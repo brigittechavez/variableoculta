@@ -5,6 +5,9 @@
 Cada video trae una página con simulaciones que se mueven, preguntas que guían y corrigen, dudas frecuentes respondidas y la lista de fuentes. Cada dato lleva un sello de evidencia: medido, probable, especulación o calculado.
 
 ## Laboratorios
+- [¿La IA es una burbuja? Lo que pasó las otras 5 veces](https://variable-oculta.netlify.app/v/05-burbuja-ia/): Algo que se duplica, el trabajo que la IA ya hace sola, la distancia entre lo que puede y lo que usamos, y un cronómetro que no opina.
+  Temas: burbuja de la IA, revoluciones tecnológicas, Carlota Pérez, ley de Moore, crecimiento exponencial, METR, productividad con IA, paradoja de Solow, adopción de la IA, IA y empleo.
+  Video (18 min): https://www.youtube.com/watch?v=GS4U0vsEbTs
 - [¿Cuándo puedes creerle a la IA? (y cuándo no)](https://variable-oculta.netlify.app/v/04-creerle-ia/): Una frase que reparte su atención, un dado cargado que elige cada palabra, un examen que premia adivinar y una pregunta hecha cinco veces.
   Temas: alucinaciones de la IA, por qué la IA inventa, modelo de lenguaje, atención (Transformer), softmax, temperatura, caso Avianca, SimpleQA, regla del MIR, entropía semántica, frontera irregular.
   Video (20 min): https://www.youtube.com/watch?v=OItgnwd-XQ8
